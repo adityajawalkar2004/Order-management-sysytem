@@ -1,0 +1,210 @@
+
+#ProductsContainer{
+   
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin: auto;
+     margin-top: 20px;
+     margin-left:40px ;
+    /* grid-template-rows: 3; */
+}
+.navbar{
+    width: 95%;
+    height: 100px;
+    /* border: 1px solid red; */
+    margin: auto;
+    background-color: #2563eb;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: relative;
+}
+#navbar{
+    width: 95%;
+    height: 100px;
+    /* border: 1px solid red; */
+    margin: auto;
+    background-color: #25a5b6;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+#AdminSerchBtn{
+   position:absolute;
+    left: 430px;
+    font-size: 17px;
+    padding: 10px 10px 10px 10px;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    color:rgb(72, 72, 72) ;
+}
+.filterlink{
+    position: absolute;
+    left: 20px;
+    /* border: 1px solid red; */
+    width: 450px;
+    height: 70px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+    background-color: #066061ce;
+}
+
+#AdminFilterBtn{
+   position:absolute;
+    left: 480px;
+    font-size: 17px;
+    padding: 10px 10px 10px 10px;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    color:rgb(72, 72, 72) ;
+    
+}
+.link{
+    position: absolute;
+    left: 585px;
+    /* border: 1px solid red; */
+    width: 550px;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+    background-color: #066061ce;
+}
+#Fbar{
+    position: absolute;
+    left: 210px;
+    width: 250px;
+    height: 45px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 10px;
+   
+}
+#sortProduct{
+   width: 100px;
+   position: absolute;
+   left: 480px;
+   height: 40px;
+   border-radius: 10px;
+
+}
+#selectFilterType{
+   width: 80px;
+  position: absolute;
+   left: 20px;
+   height: 40px;
+   border-radius: 10px;
+
+}
+#selectCriteriaType{
+   width: 100px;
+  position: absolute;
+   left: 105px;
+   height: 40px;
+   border-radius: 10px;
+
+}
+.navLinks{
+    text-decoration: none;
+    color: white;
+
+}
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+}
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border: 1px solid #eee;
+    width: 250px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Image Styling */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Ensures the product image isn't distorted */
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 15px;
+}
+
+/* Text Elements */
+.card h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin: 10px 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 2.4em; /* Keeps heights consistent even with long names */
+    overflow: hidden;
+}
+
+.card h2 {
+    font-size: 1.4rem;
+    color: #2563eb; /* A nice professional blue */
+    margin: 5px 0;
+}
+
+/* Status Styling (Available vs Unavailable) */
+.card h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: auto; /* Pushes status to the bottom */
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+#PaginationBtn{
+    
+    width: 100%;
+    height: 30px;
+    /* border: 1px solid red; */
+    margin-left: 43%;
+    
+    
+}
+.btn{
+    
+    font-size: 18px;
+    background-color: #c6c4c4;
+    border-radius: 6px;
+    border: none;
+    color:black ;
+    margin-left: 10px;
+   
+}

@@ -1,0 +1,253 @@
+{
+  "Employee": [
+    {
+      "customer_name": "kunal",
+      "mobile_number": 1234567891,
+      "products_purchased": "pencil",
+      "Quantity_Ordered": 12,
+      "Total_Amount": 119,
+      "Delivary_Address": "latur",
+      "Payment_Status": "Refunded",
+      "Order_Status": "Shipped",
+      "id": "h9SDlzJgrfs"
+    },
+    {
+      "customer_name": "Aryan Deshkar",
+      "mobile_number": 1231231231,
+      "products_purchased": "pencil",
+      "Quantity_Ordered": 9,
+      "Total_Amount": 99,
+      "Delivary_Address": "Kharbi",
+      "Payment_Status": "Paid",
+      "Order_Status": "Delivered",
+      "id": "e2tPcXhJB8Y"
+    },
+    {
+      "customer_name": "Yamini Kadu",
+      "mobile_number": 215212125,
+      "products_purchased": "laptop",
+      "Quantity_Ordered": 1,
+      "Total_Amount": 123120,
+      "Delivary_Address": "Rameshwari",
+      "Payment_Status": "Paid",
+      "Order_Status": "Cancelled",
+      "id": "BdkpyeBNcLU"
+    },
+    {
+      "customer_name": "yash wanaskar",
+      "mobile_number": 3366998877,
+      "products_purchased": "Tv",
+      "Quantity_Ordered": 2,
+      "Total_Amount": 123011,
+      "Delivary_Address": "Kharbi",
+      "Payment_Status": "Pending",
+      "Order_Status": "Processing",
+      "id": "Asi8czJIups"
+    },
+    {
+      "customer_name": "Vedant Bhange",
+      "mobile_number": 9992224445,
+      "products_purchased": "Shoe",
+      "Quantity_Ordered": 11,
+      "Total_Amount": 12011,
+      "Delivary_Address": "Automotive Square",
+      "Payment_Status": "Paid",
+      "Order_Status": "Delivered",
+      "id": "37EiXsZRQmY"
+    },
+    {
+      "customer_name": "Akshata Mogre",
+      "mobile_number": 9686115337,
+      "products_purchased": "Blanket",
+      "Quantity_Ordered": 1,
+      "Total_Amount": 1500,
+      "Delivary_Address": "Nagpur",
+      "Payment_Status": "Pending",
+      "Order_Status": "Processing",
+      "id": "w4aPYW47vW0"
+    }
+  ],
+  "products": [
+    {
+      "name": "laptop",
+      "brand": "hp",
+      "category": "electronics",
+      "price": 790000,
+      "quantity": 12,
+      "image": "https://cdn.assets.prezly.com/5b79cc3a-6778-4bc7-a620-346a387dc95d/-/format/auto/aspire-vero_16-03.jpg",
+      "status": "Available",
+      "id": "T8LxjNbBWuQ"
+    },
+    {
+      "name": "bottel",
+      "brand": "Pigeon",
+      "category": "water Bottel",
+      "price": 101,
+      "quantity": 16,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyG1yCViQwOOSGKeXidLXLEmC-QZIE73KXYA&s",
+      "status": "Available",
+      "id": "hwA8mp6H-VE"
+    },
+    {
+      "name": "pencil",
+      "brand": "Natraj",
+      "category": "General",
+      "price": 10,
+      "quantity": 149,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUy-uWnjqgpXHdAfD84lZkgOrW6Ti0uxmdxw&s",
+      "status": "Available",
+      "id": "R-q5XbBCuWs"
+    },
+    {
+      "name": "s26",
+      "brand": "Samsung",
+      "category": "Electronics",
+      "price": 147000,
+      "quantity": 9,
+      "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/321482_0_ODUdMBe-Y.png?updatedAt=1772297566811",
+      "status": "Available",
+      "id": "0A7xOvsb3_A"
+    },
+    {
+      "name": "books",
+      "brand": "classmate",
+      "category": "General",
+      "price": 100,
+      "quantity": 13,
+      "image": "https://m.media-amazon.com/images/I/81SQKqZNVyL.jpg",
+      "status": "Available",
+      "id": "VGAYazwDn1k"
+    },
+    {
+      "name": "Speaker",
+      "brand": "Bolt",
+      "category": "Electronics",
+      "price": 15000,
+      "quantity": 5,
+      "image": "https://www.boat-lifestyle.com/cdn/shop/files/81vQE-K7uRL._SY450_450x.jpg?v=1686146357",
+      "status": "Available",
+      "id": "_kZ_JG05CJk"
+    },
+    {
+      "name": "Blanket",
+      "brand": "CottonKing",
+      "category": "cloth",
+      "price": 8000,
+      "quantity": 10,
+      "image": "https://3.imimg.com/data3/LL/FA/MY-8912755/softy-mink-blankets-500x500.jpg",
+      "status": "Available",
+      "id": "BhDpfITWrgA"
+    },
+    {
+      "name": "Bag",
+      "brand": "American Tourister",
+      "category": "School Bag",
+      "price": 4520,
+      "quantity": 12,
+      "image": "https://img.magnific.com/free-psd/modern-grey-black-backpack-isolated_84443-81427.jpg?semt=ais_hybrid&w=740&q=80",
+      "status": "Available",
+      "id": "carz5AnG9vY"
+    },
+    {
+      "name": "Perfume",
+      "brand": "Gucci",
+      "category": "Perfume",
+      "price": 12000,
+      "quantity": 13,
+      "image": "https://images.unsplash.com/photo-1687198192320-333497e0cdad?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGd1Y2NpJTIwcGVyZnVtZXxlbnwwfHwwfHx8MA%3D%3D",
+      "status": "Available",
+      "id": "RV-aYdl7h4w"
+    },
+    {
+      "name": "FaceWash",
+      "brand": "Mamaearth",
+      "category": "Beuty",
+      "price": 501,
+      "quantity": 16,
+      "image": "https://images.mamaearth.in/catalog/product/r/i/rice_fw_150ml.jpg?format=auto&width=300&height=300",
+      "status": "Available",
+      "id": "hwA8mp6H-VE"
+    },
+    {
+      "name": "Puma Tshirt",
+      "brand": "Puma",
+      "category": "Cloth",
+      "price": 999,
+      "quantity": 949,
+      "image": "https://assets.ajio.com/medias/sys_master/root/20230915/UQp3/65048615ddf7791519dcdece/-473Wx593H-466582506-black-MODEL.jpg",
+      "status": "Available",
+      "id": "R-q5XbBCuWs"
+    },
+    {
+      "name": "Puma Sneakers",
+      "brand": "Puma",
+      "category": "Footwear",
+      "price": 1990,
+      "quantity": 20,
+      "image": "https://images.unsplash.com/photo-1715003132895-b10a23d3c90f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHVtYSUyMHNob2VzfGVufDB8fDB8fHww",
+      "status": "Unavailable",
+      "id": "DZfsr-DVB9U"
+    },
+    {
+      "name": "Iphone 17 pro",
+      "brand": "Apple",
+      "category": "Electronics",
+      "price": 147000,
+      "quantity": 9,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThussNtyip2hzuXRY1weMfl_zZxoJejVRJTQ&s",
+      "status": "Available",
+      "id": "0A7xOvsb3_A"
+    },
+    {
+      "name": "Compass Box",
+      "brand": "classmate",
+      "category": "General",
+      "price": 150,
+      "quantity": 12,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXEGkTA1UJCXWGaNpbPfe31ldNcAMw8TYB2A&s",
+      "status": "Available",
+      "id": "VGAYazwDn1k"
+    },
+    {
+      "name": "laptop",
+      "brand": "Asus",
+      "category": "Electronics",
+      "price": 170000,
+      "quantity": 9,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc9cqoPp7AcaZillOpXguPh1iqJlGELCDFrA&s",
+      "status": "Available",
+      "id": "_kZ_JG05CJk"
+    },
+    {
+      "name": "Shoe",
+      "brand": "Adidas",
+      "category": "Footwear",
+      "price": 27000,
+      "quantity": 10,
+      "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/shoe/g/d/u/-original-imahgbrxzrhf6jme.jpeg?q=90",
+      "status": "Available",
+      "id": "BhDpfITWrgA"
+    },
+    {
+      "name": "Bike",
+      "brand": "Hero",
+      "category": "Vehical",
+      "price": 1200000,
+      "quantity": 3,
+      "image": "https://imgd.aeplcdn.com/664x374/n/bw/models/colors/hero-select-model-black-red-purple-1706531440568.png?q=80",
+      "status": "Available",
+      "id": "2C-ao7MwFDM"
+    },
+    {
+      "name": "Sunglases",
+      "brand": "lenscart",
+      "category": "Spec",
+      "price": 100,
+      "quantity": 5,
+      "image": "https://www.arcadiolifestyle.com/cdn/shop/products/ROVER-Premium-Sunglass-AR-PL344-ARCADIO-842.jpg?v=1696035502",
+      "status": "Available",
+      "id": "-w1mdeyTssg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

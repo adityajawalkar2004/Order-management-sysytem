@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<div class="dashboard-container">
+    <div class="brand">
+        <h1>TECHNOVA STORE</h1>
+        <p>Product-Based Company</p>
+    </div>
+    <header class="top-header">
+    <nav class="navbar">
+        
+            <select name="" id="selectNAV">
+                <option value="name">By Name</option>
+                <option value="brand">By Brand</option>
+                <option value="category">By Category</option>
+            </select>
+            <input type="search" name="" id="Sbar" placeholder="Enter Products">
+            <button id="AdminSerchBtn">Search</button></li>
+            <div id="link">
+            <a class="navLinks" href="./Employee/Employee.html"> Add Customer </a>
+            <a class="navLinks" href="./Dasboard/dashBoard.html"> DashBoard</a>
+            <a class="navLinks" href="./Products/Products.html"> Products</a>
+             
+            </div>
+            
+        </nav>
+    </header>
+    <div id="serchItem">
+
+    </div>
+
+    <div class="grid-layout">
+        <!-- Section: Add Product -->
+        <section class="card">
+            <div class="card-header">
+                <i class="fas fa-plus-circle"></i>
+                <h2>Add New Product</h2>
+            </div>
+            <form action="" id="AddProducts" class="form-grid">
+                <input type="text" name="Pname" placeholder="Product Name" required>
+                <input type="text" name="Pbrand" placeholder="Brand Name">
+                <input type="text" name="Pcategory" placeholder="Category">
+                <input type="number" name="Pprice" placeholder="Price ($)">
+                <input type="number" name="Pquantity" placeholder="Stock Quantity">
+                <input type="url" name="Pimage" placeholder="Image URL">
+                <select name="Pstatus">
+                    <option value="Available">Available</option>
+                    <option value="Unavailable">Unavailable</option>
+                </select>
+                <button type="submit" class="btn-primary">Add Product</button>
+            </form>
+        </section>
+
+        <!-- Section: Update & Delete -->
+        <div class="sidebar-layout">
+            <section class="card">
+                <div class="card-header">
+                    <i class="fas fa-edit"></i>
+                    <h2>Update Product</h2>
+                </div>
+                <div class="search-group">
+                    <input type="text" id="UpdateBox" placeholder="Enter Product ID">
+                    <button onclick="getupdateDetails()" class="btn-secondary">Search</button>
+                </div>
+                <form action="" id="UpdateProductsDetails" class="form-grid">
+                    <input type="text" name="Pname" placeholder="Product Name">
+                    <input type="number" name="Pprice" placeholder="Price">
+                    <input type="number" name="Pquantity" placeholder="Quantity">
+                    <select name="Pstatus">
+                        <option value="1">Available</option>
+                        <option value="0">Unavailable</option>
+                    </select>
+                    <button type="submit" class="btn-success">Save Changes</button>
+                </form>
+            </section>
+
+            <section class="card delete-card">
+                <div class="card-header">
+                    <i class="fas fa-trash-alt"></i>
+                    <h2>Remove </h2>
+                </div>
+                <div class="search-group">
+                    <input type="text" id="deleteInpBox" placeholder="Enter Product ID">
+                    <button id="DeleteBtn" class="btn-danger">Delete</button>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+<h1>Products:</h1>
+
+<div id="Container">
+        
+</div>
+
+</body>
+<script src="./scripts.js"></script>
+<link rel="stylesheet" href="./Admin.css">
+</html>

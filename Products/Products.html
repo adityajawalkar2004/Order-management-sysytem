@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="dashboard-container">
+    <div class="brand">
+        <h1>TECHNOVA STORE</h1>
+        <p>Product-Based Company</p>
+    </div>
+
+    <!-- For Filteration navbar -->
+    <header class="top-header">
+    <nav id="navbar">
+
+
+            <div class="filterlink">
+                <a class="navLinks" href="../Employee/Employee.html"> Add Customer </a>
+                <a class="navLinks" href="../Dasboard/dashBoard.html"> DashBoard</a>
+                <a class="navLinks" href="../Admin.html"> Home</a>
+            </div> 
+            <select name="" id="sortProduct">
+                    <option value="">Sort Product</option>
+                    <option value="name">A-Z</option>
+                    <option value="-name">Z-A</option>
+                    <option value="-price"> price High to low</option>
+                    <option value="price"> price Low to high</option>
+                </select>
+              
+            <div class="link">
+                
+
+            <select name="" id="selectFilterType">
+                <option value="price">By Price</option>
+                <option value="quantity">By Quantity</option>
+                
+            </select>
+
+            <select name="" id="selectCriteriaType">
+                    <option value="gt">By Greater</option>
+                    <option value="lt">By Smaller</option>
+                    <option value="gte">By Greater & Equal</option>
+                    <option value="lte">By Lessar & Equal</option>
+                    <option value="eq">By Equal</option>
+                    <option value="ne">By Not Equal</option>
+            </select>
+
+                <input type="search" name="" id="Fbar" placeholder="Enter Products">
+                <button id="AdminFilterBtn">Filter</button>
+            </div>
+            
+        </nav>
+    </header>
+
+
+    <div id="PaginationBtn"></div>
+    <div id="ProductsContainer">
+        
+    </div>
+
+
+    <div id="PaginationBtn"></div>
+
+    
+    
+</body>
+<link rel="stylesheet" href="./Products.css">
+<script src="./Products.js"></script>
+</html>

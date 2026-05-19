@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Form</title>
+  <link rel="stylesheet" href="./Employee.css">
+</head>
+<body>
+    <header>
+        <h1>TECHNOVA STORE</h1>
+        <p>Product-Based Company </p>
+    </header>
+    <header class="top-header">
+    <nav class="navbar">
+        
+            <select name="" id="selectCustomerNAV">
+                <option value="customer_name">By Name</option>
+                <option value="products_purchased">By product</option>
+                <option value="Delivary_Address">By Address</option>
+                <option value="Order_Status">By Status</option>
+            </select>
+            <input type="search" name="" id="SCustomerbar" placeholder="Enter Name,Address,Quantity">
+            <button id="EmployeeSearchBtn">Search</button></li>
+            <select name="" id="SortCustomer">
+              <option value="">Sort Customer</option>
+              <option value="id">Lastest Order</option>
+              <option value="-id">Oldest Order</option>
+              <option value="Order_Status">Order Status</option>
+            </select>
+            <div id="link">
+            <a class="navLinks" href="../Admin.html"> Home </a>
+            <a class="navLinks" href="../Dasboard/dashBoard.html"> Dashboard </a>
+            <a class="navLinks" href="../Products/Products.html"> Products </a>
+             
+            </div>
+            
+        </nav>
+    </header>
+
+
+    <div id="SearchCustomer">
+
+    </div>
+
+
+  <div class="form-container">
+    <h2>Customer Order Form</h2>
+    <form  method="post" id="CustomerDetails">
+
+      <label for="customerName">Customer Name</label>
+      <input type="text" id="customerName" name="CName" required>
+
+      <label for="mobileNumber">Mobile Number</label>
+      <input type="tel" id="mobileNumber" name="CNumber"  required>
+
+      <label for="productPurchased">Product Purchased</label>
+      <input type="text" id="productPurchased" name="Cproduct_purchased" required>
+
+      <label for="quantityOrdered">Quantity Ordered</label>
+      <input type="number" id="quantityOrdered" name="CQuantity_Ordered"  required>
+
+      <label for="totalAmount">Total Amount</label>
+      <input type="number" id="totalAmount" name="CTotal_Amount"  required>
+
+      <label for="deliveryAddress">Delivery Address</label>
+      <textarea id="deliveryAddress" name="CDelivary_Address"  required></textarea>
+
+      <label for="paymentStatus">Payment Status</label>
+      <select id="paymentStatus" name="CPayment_Status" required>
+        <option value="">Select Payment Status</option>
+        <option value="Paid">Paid</option>
+        <option value="Pending">Pending</option>
+        <option value="Failed">Failed</option>
+      </select>
+
+      <label for="orderStatus">Order Status</label>
+      <select id="orderStatus" name="COrder_Status" required>
+        <option value="">Select Order Status</option>
+        <option value="Processing">Processing</option>
+        <option value="Shipped">Shipped</option>
+        <option value="Delivered">Delivered</option>
+        <option value="Cancelled">Cancelled</option>
+      </select>
+
+      <div class="btn-group">
+        <button type="submit" id="submit-btn">Submit</button>
+      </div>
+
+    </form>
+  </div>
+  <!-- for update -->
+   <div id="SearchForUpdate">
+        <input type="text" name="" id="UpdateSearchBar" placeholder="Enter Products ID">
+        <button id="SearchUpdateBtn" onclick="getCustomerUpdateDetails()">Search</button>
+   </div>
+
+
+  
+  <div class="container">
+    <h2>Update Order</h2>
+    <form action="" method="" id="UpdateDetails">
+
+      <label for="orderStatus">Change Order Status</label>
+      <select id="orderStatus" name="COrder_Status" required>
+        <option value="">Select Order Status</option>
+        <option value="Processing">Processing</option>
+        <option value="Packed">Packed</option>
+        <option value="Shipped">Shipped</option>
+        <option value="Out for Delivery">Out for Delivery</option>
+        <option value="Delivered">Delivered</option>
+        <option value="Cancelled">Cancelled</option>
+      </select>
+
+      <label for="paymentStatus">Update Payment Status</label>
+      <select id="paymentStatus" name="CPayment_Status" required>
+        <option value="">Select Payment Status</option>
+        <option value="Pending">Pending</option>
+        <option value="Paid">Paid</option>
+        <option value="Failed">Failed</option>
+        <option value="Refunded">Refunded</option>
+      </select>
+
+
+      <button type="submit">Update Order</button>
+    </form>
+  </div>
+
+
+  <div id="TableContainer">
+    <table  id="customer_table" border="1" >
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th> Name</th>
+          <th>Number</th>
+          <th>Product</th>
+          <th>Quantity</th>
+          <th>Total Amount</th>
+          <th>Address</th>
+          <th>Payment</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="CustomerTable">
+
+      </tbody>
+    </table> 
+  </div>
+  
+
+</body>
+<script src="./Employee.js"></script>
+</html>

@@ -1,0 +1,130 @@
+body{
+    position: relative;
+}
+.navbar{
+    width: 95%;
+    height: 100px;
+    /* border: 1px solid red; */
+    margin: auto;
+    background-color: #2563eb;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: relative;
+}
+#link{
+    position: absolute;
+    left: 550px;
+    /* border: 1px solid red; */
+    width: 450px;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+    background-color: #063bae;
+}
+.navLinks{
+    text-decoration: none;
+    color: white;
+
+}
+.brand{
+    color: white;
+    position: absolute;
+    left: 100px;
+}
+/* for products */
+.stat-card{
+    position: absolute;
+    width: 250px;
+    top: 150px;
+    left:200px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #ffffff, #f3f7ff);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.stat-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.stat-icon{
+    width: 160px;
+    height: 60px;
+    /* border-radius: 50%; */
+    color: rgb(16, 15, 15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    background-color: #898888;
+    padding: 10px 10px 10px 10px;
+}
+
+.stat-content p{
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+.stat-content h2{
+    margin: 5px 0 0;
+    font-size: 32px;
+    color: #111;
+}
+/* for customers */
+.stat-card2{
+    position: absolute;
+    width: 250px;
+    top: 150px;
+    left:600px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #ffffff, #f3f7ff);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.stat-card2:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.stat-icon2{
+    width: 160px;
+    height: 60px;
+    /* border-radius: 50%; */
+    color: rgb(16, 15, 15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    background-color: #898888;
+    padding: 10px 10px 10px 10px;
+}
+
+.stat-content2 p{
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+.stat-content h2{
+    margin: 5px 0 0;
+    font-size: 32px;
+    color: #111;
+}
